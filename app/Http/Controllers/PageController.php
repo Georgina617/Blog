@@ -1,0 +1,26 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class PageController extends Controller
+{
+    public function about()
+    {
+        return view("about");
+    }
+
+    public function contact()
+    {
+        return view("contact");
+    }
+
+    public function home()
+    {
+        return view("welcome", [
+            'students' => ['Alice', 'Bob', 'Charlie', 'Diana'],
+            'sitename' => 'Mar Emylan K'
+        ]);
+    }
+}
